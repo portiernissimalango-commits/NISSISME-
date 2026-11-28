@@ -50,7 +50,9 @@ nav button[aria-current="page"]{color:var(--or);border-top-color:var(--or);font-
     <h2>Auteur</h2>
     <article><p>Gabriel Nissi Malango</p></article>
   </section>
-  <section id="propheties" hidden><h2>Prophéties</h2><div></div></section>
+  <section id="propheties" hidden><h2>Prophéties</h2>
+    <img class="affiche" src="04ce1560-3037-4df3-8733-9b8ab3169c6d.jpg" alt="Deuxième prophétie : le monde est obscurci par les hommes" loading="lazy" onerror="this.remove()">
+    <div></div></section>
   <section id="enseignements" hidden><h2>Enseignements</h2><div></div></section>
   <section id="citations" hidden><h2>Citations</h2><div></div></section>
   <section id="annonces" hidden><h2>Annonces</h2><div></div></section>
@@ -88,6 +90,9 @@ async function charger(nom) {
     const r = await fetch(nom + '.txt', {cache: 'no-cache'});
     if (!r.ok && r.status !== 404) throw new Error();
     const brut = (r.ok ? await r.text() : '').replace(/\r/g, '').trim();
+    // Prophéties : ne pas afficher le texte d'exemple sous les images.
+    const exemples = ['', 'Les textes seront ajoutés prochainement.', '# Titre de la prophétie\nÉcrivez ici le texte.'];
+    if (nom === 'propheties' && exemples.includes(brut)) return;
     if (!brut) return carte(zone, '', 'Les textes seront ajoutés prochainement.');
     const textes = [];
     for (const ligne of brut.split('\n')) {
