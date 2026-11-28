@@ -1,0 +1,109 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://portiernissimalango-commits.github.io/NISSISME-/
+Subject: NISSISME
+Date: Sat, 28 Nov 2026 01:36:02 +0200
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--h6h1E7QOfU2HVCabh23lug67ZxO4YVL6p3nykOrur6----"
+
+
+------MultipartBoundary--h6h1E7QOfU2HVCabh23lug67ZxO4YVL6p3nykOrur6----
+Content-Type: text/html
+Content-ID: <frame-6AED53D0ABC90ABE902641485045E8E1@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://portiernissimalango-commits.github.io/NISSISME-/
+
+<!DOCTYPE html><html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-d6ccff32-9a0c-42e0-a8e5-76366eb0b234@mhtml.blink" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NISSISME</title>
+<meta name="theme-color" content="#0b1736">
+<link rel="manifest" href="https://portiernissimalango-commits.github.io/NISSISME-/manifest.json">
+<link rel="icon" href="https://portiernissimalango-commits.github.io/NISSISME-/icon.svg">
+<link rel="apple-touch-icon" href="https://portiernissimalango-commits.github.io/NISSISME-/icon.svg">
+
+</head>
+<body>
+<header>
+  <img src="https://portiernissimalango-commits.github.io/NISSISME-/icon.svg" width="84" height="84" alt="">
+  <h1>NISSISME</h1>
+  <p>Prophétisme du futur dernier Âge des hommes</p>
+</header>
+<main>
+  <section id="accueil">
+    <h2>Présentation</h2>
+    <article><p>Le NISSISME est une doctrine basée sur la Bible. Il présente des citations sur la fin du monde, des prophéties, des enseignements et des réflexions sur les événements prophétiques dans cette génération Z.</p></article>
+    <h2>Contenu</h2>
+    <article><ul>
+      <li>Les textes fondateurs du NISSISME</li>
+      <li>Les enseignements</li>
+      <li>Les messages prophétiques et les annonces</li>
+    </ul></article>
+    <h2>Auteur</h2>
+    <article><p>Gabriel Nissi Malango</p></article>
+  </section>
+  
+  
+</main>
+<nav>
+  <button data-page="accueil" aria-current="page">Accueil</button>
+  <button data-page="propheties">Prophéties</button>
+  <button data-page="enseignements">Enseignements</button>
+</nav>
+
+
+
+</body></html>
+------MultipartBoundary--h6h1E7QOfU2HVCabh23lug67ZxO4YVL6p3nykOrur6----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-d6ccff32-9a0c-42e0-a8e5-76366eb0b234@mhtml.blink
+
+@charset "utf-8";
+
+:root { --nuit: #0b1736; --carte: #142450; --or: #e5b94e; --texte: #f3f0e6; }
+
+* { box-sizing: border-box; }
+
+body { margin: 0px; background: var(--nuit); color: var(--texte); font: 17px / 1.65 system-ui, sans-serif; padding-bottom: 96px; }
+
+header { text-align: center; padding: 28px 16px 20px; border-bottom: 2px solid var(--or); }
+
+header img { width: 84px; height: 84px; border-radius: 20px; }
+
+h1 { font-family: Georgia, serif; color: var(--or); letter-spacing: 0.14em; margin: 10px 0px 0px; font-size: 2rem; }
+
+header p { margin: 4px 0px 0px; font-style: italic; }
+
+main { max-width: 640px; margin: auto; padding: 16px; }
+
+section[hidden] { display: none; }
+
+h2 { font-family: Georgia, serif; color: var(--or); margin: 8px 0px 12px; }
+
+article { background: var(--carte); border-radius: 14px; padding: 16px; margin-bottom: 14px; overflow-wrap: anywhere; }
+
+article h3 { margin: 0px 0px 8px; color: var(--or); font-size: 1.1rem; }
+
+article p { margin: 0px; white-space: pre-line; }
+
+ul { margin: 0px; padding-left: 20px; }
+
+nav { position: fixed; left: 0px; right: 0px; bottom: 0px; display: flex; background: rgb(8, 16, 40); border-top: 1px solid var(--or); padding-bottom: env(safe-area-inset-bottom); }
+
+nav button { flex: 1 1 0%; background: none; border-width: 3px 0px 0px; border-right-style: initial; border-bottom-style: initial; border-left-style: initial; border-right-color: initial; border-bottom-color: initial; border-left-color: initial; border-image: initial; border-top-style: solid; border-top-color: transparent; color: var(--texte); font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-size: 0.9rem; padding: 16px 4px; cursor: pointer; }
+
+nav button[aria-current="page"] { color: var(--or); border-top-color: var(--or); font-weight: 700; }
+------MultipartBoundary--h6h1E7QOfU2HVCabh23lug67ZxO4YVL6p3nykOrur6----
+Content-Type: image/svg+xml
+Content-Transfer-Encoding: binary
+Content-Location: https://portiernissimalango-commits.github.io/NISSISME-/icon.svg
+
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0b1736"/>
+  <circle cx="256" cy="256" r="170" fill="none" stroke="#e5b94e" stroke-width="13"/>
+  <text x="256" y="332" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="220" fill="#e5b94e">N</text>
+</svg>
+
+------MultipartBoundary--h6h1E7QOfU2HVCabh23lug67ZxO4YVL6p3nykOrur6------
