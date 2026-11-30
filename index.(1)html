@@ -79,7 +79,7 @@ nav button[aria-current="page"]{color:var(--or);border-top-color:var(--or);font-
     <img class="affiche" src="annonce-enlevement.jpg" alt="Annonce : L’enlèvement approche" loading="lazy" onerror="this.remove()">
     <div></div></section>
   <section id="questions" hidden><h2>Questions de réflexion</h2>
-    <img class="affiche" src="Reflexion_Discerner_le_coeur (1) .jpg" alt="Réflexion : Discerner le cœur de l’homme" loading="lazy" onerror="this.remove()">
+    <img class="affiche" src="Reflexion_Discerner_le_coeur (1).jpg" alt="Réflexion : Discerner le cœur de l’homme" loading="lazy" onerror="this.remove()">
     <div></div></section>
 </main>
 <nav>
