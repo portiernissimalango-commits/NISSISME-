@@ -1,0 +1,19 @@
+{
+  "name": "E.C.C Église Corps de Christ",
+  "short_name": "E.C.C",
+  "description": "E.C.C, Église Corps de Christ, Église en ligne : prophéties, livres, enseignements, citations, annonces et réflexions.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06205c",
+  "theme_color": "#041238",
+  "icons": [
+    {
+      "src": "copilot_image_1796892995755.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
