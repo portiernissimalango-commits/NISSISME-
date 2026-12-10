@@ -22,4 +22,4 @@ Ce dépôt contiendra :
 Les documents seront ajoutés progressivement.
 
 ## Auteur
-Prophète jonath Gabriel Nissi Malango PORTIER DE CHRIST 
+Prophète jonath Gabriel Nissi Malango PORTIER DE CHRIST.
