@@ -1,19 +1,25 @@
 
-# NISSISME
 
-*Prophétisme du futur dernier Âge des hommes*
+# E.C.C
+
+*Eglise corps du Christ*
 
 ## Présentation
-Le NISSISME est une doctrine basée sur la Bible. Il présente des citations sur la fin du monde, des prophéties, des enseignements et des réflexions sur les événements prophétiques dans cette génération Z.
+E.C.C est une église Christocentrique basé sur les enseignements des apôtres et des prophètes de Jésus-Christ le seigneur ( Ephèsien 2:20 ). Elle présente plusieurs travaux spirituel présenté dans chaque rubrique et elle fais appele aux chrétiens du monde entier de se réunir en bloc at partir de son plateforme pour l'édification Commune.
 
 ## Contenu
 Ce dépôt contiendra :
 
-- les textes fondateurs du NISSISME ;
+- les textes fondateurs d'E.C.C ;
 - les enseignements ;
-- les messages prophétiques et les annonces.
+- les messages prophétiques
+- les livres 
+- les citations
+- la  lecture de la bible 
+-les vidéo 
+-Autre.
 
 Les documents seront ajoutés progressivement.
 
 ## Auteur
-Gabriel Nissi Malango
+Prophète jonath Gabriel Nissi Malango PORTIER DE CHRIST 
