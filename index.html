@@ -386,5 +386,59 @@ afficher();
 
 </script>
 <script data-goatcounter="https://nissisme.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <section id="inscription" style="max-width: 650px; margin: 40px auto; padding: 30px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; font-family: Georgia, serif;">
+  <h2 style="text-align: center; margin-bottom: 10px;">Inscription des Membres — E.C.C</h2>
+  <p style="text-align: center; color: #4a5568; margin-bottom: 25px;">
+    Rejoignez la famille de l'Église Corps de Christ en ligne pour recevoir les enseignements, les messages prophétiques et participer aux rassemblements.
+  </p>
+
+  <!-- Remplacez VOTRE_ID_FORMSPREE par votre identifiant Formspree ou Web3Forms -->
+  <form action="https://formspree.io/f/VOTRE_ID_FORMSPREE" method="POST">
+    <div style="margin-bottom: 15px;">
+      <label for="nom" style="display: block; font-weight: bold; margin-bottom: 5px;">Nom et Prénom *</label>
+      <input type="text" id="nom" name="nom" required placeholder="Ex. : Jean-Paul Mukendi"
+             style="width: 100%; padding: 10px; border: 1px solid #cbd5e0; border-radius: 6px; box-sizing: border-box;">
+    </div>
+
+    <div style="margin-bottom: 15px;">
+      <label for="email" style="display: block; font-weight: bold; margin-bottom: 5px;">Adresse e-mail *</label>
+      <input type="email" id="email" name="email" required placeholder="exemple@domaine.com"
+             style="width: 100%; padding: 10px; border: 1px solid #cbd5e0; border-radius: 6px; box-sizing: border-box;">
+    </div>
+
+    <div style="margin-bottom: 15px;">
+      <label for="whatsapp" style="display: block; font-weight: bold; margin-bottom: 5px;">Numéro WhatsApp (avec indicatif)</label>
+      <input type="tel" id="whatsapp" name="whatsapp" placeholder="Ex. : +243 000 000 000"
+             style="width: 100%; padding: 10px; border: 1px solid #cbd5e0; border-radius: 6px; box-sizing: border-box;">
+    </div>
+
+    <div style="margin-bottom: 15px;">
+      <label for="pays" style="display: block; font-weight: bold; margin-bottom: 5px;">Pays et Ville *</label>
+      <input type="text" id="pays" name="pays" required placeholder="Ex. : RD Congo, Lubumbashi"
+             style="width: 100%; padding: 10px; border: 1px solid #cbd5e0; border-radius: 6px; box-sizing: border-box;">
+    </div>
+
+    <div style="margin-bottom: 15px;">
+      <label for="engagement" style="display: block; font-weight: bold; margin-bottom: 5px;">Votre souhait principal</label>
+      <select id="engagement" name="engagement"
+              style="width: 100%; padding: 10px; border: 1px solid #cbd5e0; border-radius: 6px; box-sizing: border-box;">
+        <option value="membre">Devenir membre de l'E.C.C en ligne</option>
+        <option value="enseignements">Recevoir les messages prophétiques et livres</option>
+        <option value="priere">Participer aux temps de prière et d'étude biblique</option>
+      </select>
+    </div>
+
+    <div style="margin-bottom: 20px;">
+      <label for="message" style="display: block; font-weight: bold; margin-bottom: 5px;">Sujet de prière ou présentation (facultatif)</label>
+      <textarea id="message" name="message" rows="3" placeholder="Écrivez votre message ici..."
+                style="width: 100%; padding: 10px; border: 1px solid #cbd5e0; border-radius: 6px; box-sizing: border-box;"></textarea>
+    </div>
+
+    <button type="submit"
+            style="width: 100%; padding: 12px; background-color: #1a365d; color: #ffffff; font-size: 16px; font-weight: bold; border: none; border-radius: 6px; cursor: pointer;">
+      Valider mon inscription
+    </button>
+  </form>
+</section>    
 </body>
 </html>
