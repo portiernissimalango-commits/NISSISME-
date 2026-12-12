@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="fr">
 <head>
@@ -68,6 +67,18 @@ article a{color:#07153f}
 .champ-form{margin-bottom:14px}
 .champ-form label{display:block;color:#ffd45a;margin-bottom:5px;font-size:.95rem}
 .champ-form input,.champ-form select,.champ-form textarea{width:100%;padding:10px 12px;border-radius:8px;border:1px solid #f4c44a;background:#041440;color:#fff;font:400 1rem/1.4 Roboto,Arial,sans-serif}
+.champ-case{display:flex;align-items:flex-start;gap:10px;margin-bottom:14px}
+.champ-case input{flex:none;width:24px;height:24px;margin:2px 0 0;accent-color:#f4c44a}
+.champ-case label{margin:0;color:#fff;font:400 .95rem/1.4 Roboto,Arial,sans-serif}
+.compte-membres{text-align:center;color:#ffd45a;font:700 1.2rem Tinos,serif;margin:0 0 12px}
+#recherche-membres{width:100%;padding:12px 16px;border-radius:24px;border:2px solid #f4c44a;background:#041440;color:#fff;font:700 1rem Roboto,Arial,sans-serif;margin:0 0 14px}
+#recherche-membres::placeholder{color:#8da0cc}
+.membre{display:flex;align-items:center;gap:12px;background:#fff;color:#1c1a17;border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.pastille{flex:none;width:42px;height:42px;border-radius:50%;background:linear-gradient(#ffe48a,#e9ae28);color:#07153f;display:flex;align-items:center;justify-content:center;font:700 1.2rem Tinos,serif}
+.membre .nom{display:block;font:700 1.1rem/1.3 Tinos,serif;color:#0b1736}
+.membre .lieu{display:block;font:400 .95rem/1.3 Roboto,Arial,sans-serif;color:#555}
+.vide-membres{background:#fff;color:#1c1a17;border-radius:10px;padding:18px;text-align:center;font:400 1.1rem/1.5 Tinos,serif}
+.note-membres{font:italic 400 .95rem/1.4 Tinos,serif;text-align:center;margin:14px 8px 0;color:#c9d4f0}
 </style>
 </head>
 <body>
@@ -89,6 +100,7 @@ article a{color:#07153f}
 <a class="carte" href="#citations"><span class="ic"><svg width="58" height="44" viewBox="0 0 58 44" aria-hidden="true" fill="#f6c94a"><path d="M25 2v10q-10 2-11 11h11v19H2V25Q3 4 25 2zM56 2v10q-10 2-11 11h11v19H33V25q1-21 23-23z"/></svg></span><span class="lb">Citation</span></a>
 <a class="carte" href="#reflexion"><span class="ic"><svg width="48" height="54" viewBox="0 0 48 56" aria-hidden="true"><path d="M24 2C12 2 4 11 4 21c0 8 6 12 9 19h22c3-7 9-11 9-19C44 11 36 2 24 2z" fill="#ffd84d"/><path d="M15 43h18v5H15zM18 50h12v5H18z" fill="#cfd5e2"/><path d="M18 24l6 6 6-6M24 30v10" stroke="#a96d00" stroke-width="3" fill="none"/></svg></span><span class="lb">Réflexion</span></a>
 <a class="carte" href="#inscription"><span class="ic"><svg width="54" height="54" viewBox="0 0 56 56" aria-hidden="true" fill="#ffffff"><circle cx="22" cy="18" r="8"/><path d="M8 44c0-8 6-13 14-13s14 5 14 13v3H8v-3z"/><path d="M42 16v12M36 22h12" stroke="#f6c94a" stroke-width="4" stroke-linecap="round"/></svg></span><span class="lb">Inscription</span></a>
+<a class="carte" href="#membres"><span class="ic"><svg width="62" height="54" viewBox="0 0 64 56" aria-hidden="true" fill="#ffffff"><circle cx="20" cy="16" r="8"/><circle cx="44" cy="16" r="8"/><path d="M4 46c0-9 7-15 16-15s16 6 16 15v3H4v-3z"/><path d="M34 33c3-1.500 6-2 10-2 9 0 16 6 16 15v3H40v-3c0-5-2-10-6-13z" opacity=".85"/></svg></span><span class="lb">Membres</span></a>
 </nav>
 <div class="bienvenue"><h2>Bienvenue sur E.C.C</h2>
 <p>Église Corps de Christ, Église en ligne : une plateforme dédiée à la révélation divine, à l’étude des Écritures et à l’annonce du message prophétique du futur dernier Âge.</p>
@@ -237,11 +249,27 @@ article a{color:#07153f}
     <label for="ecc-message">Sujet de prière ou présentation (facultatif)</label>
     <textarea id="ecc-message" rows="3" placeholder="Écrivez votre message ici..."></textarea>
   </div>
+  <div class="champ-case">
+    <input type="checkbox" id="ecc-age" required>
+    <label for="ecc-age">J'ai 18 ans ou plus, ou j'ai l'accord de mes parents. *</label>
+  </div>
+  <div class="champ-case">
+    <input type="checkbox" id="ecc-affichage">
+    <label for="ecc-affichage">J'accepte que mon nom, mon pays et ma ville apparaissent dans la liste des membres de l'E.C.C. Mon numéro et mon e-mail ne seront jamais publiés.</label>
+  </div>
   <button type="submit" class="bouton" style="width:100%">Envoyer l'inscription sur WhatsApp</button>
 </form>
 </section>
+<section id="membres" hidden><h2>Membres</h2>
+<article><p>Voici les frères et sœurs qui ont rejoint la famille de l’E.C.C, Église en ligne.</p></article>
+<p class="compte-membres" id="compte-membres"></p>
+<input id="recherche-membres" type="search" placeholder="Rechercher un membre, un pays, une ville…" aria-label="Rechercher un membre" hidden>
+<div id="liste-membres"></div>
+<p style="text-align:center;margin:18px 0 0"><a class="bouton" href="#inscription">Devenir membre →</a></p>
+<p class="note-membres">Seuls les membres qui ont donné leur accord apparaissent ici. Leurs numéros et adresses e-mail ne sont jamais publiés.</p>
+</section>
 <section id="plus" hidden><h2>Toutes les rubriques</h2>
-<p class="liens"><a href="#accueil">Accueil</a><a href="#enseignements">Enseignements</a><a href="#messages">Messages Prophétiques</a><a href="#videos">Vidéos</a><a href="#actualites">Actualités Prophétiques</a><a href="#bible">Bible</a><a href="#apropos">À propos</a><a href="#contact">Contact</a><a href="#livres">Livres</a><a href="#citations">Citation</a><a href="#reflexion">Réflexion</a><a href="#annonces">Annonce</a><a href="#evenements">Événements</a><a href="#inscription">Inscription des Membres</a></p>
+<p class="liens"><a href="#accueil">Accueil</a><a href="#enseignements">Enseignements</a><a href="#messages">Messages Prophétiques</a><a href="#videos">Vidéos</a><a href="#actualites">Actualités Prophétiques</a><a href="#bible">Bible</a><a href="#apropos">À propos</a><a href="#contact">Contact</a><a href="#livres">Livres</a><a href="#citations">Citation</a><a href="#reflexion">Réflexion</a><a href="#annonces">Annonce</a><a href="#evenements">Événements</a><a href="#inscription">Inscription des Membres</a><a href="#membres">Membres</a></p>
 </section>
 </main>
 <nav class="barre" aria-label="Menu principal">
@@ -412,17 +440,76 @@ for (let n = 1; n <= 4; n++) {
   document.getElementById('images-citations').append(img);
 }
 document.querySelectorAll('.textes').forEach(charger);
+
+// Rubrique Membres : la liste vient du fichier membres.txt (une ligne : Nom complet, Pays, Ville).
+let listeMembres = [];
+
+function lireMembres(brut) {
+  return brut.replace(/\r/g, '').split('\n')
+    .map(l => l.trim())
+    .filter(l => l && l[0] !== '#')
+    .map(l => {
+      const parties = l.split(',').map(p => p.trim()).filter(Boolean);
+      return {nom: parties[0] || '', lieu: parties.slice(1).join(', ')};
+    })
+    .filter(m => m.nom)
+    .sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
+}
+
+function montrerMembres(filtre) {
+  const zone = document.getElementById('liste-membres');
+  zone.replaceChildren();
+  const f = (filtre || '').trim().toLowerCase();
+  const vus = listeMembres.filter(m => !f || (m.nom + ' ' + m.lieu).toLowerCase().includes(f));
+  if (!listeMembres.length || !vus.length) {
+    const vide = document.createElement('p'); vide.className = 'vide-membres';
+    vide.textContent = listeMembres.length ? 'Aucun membre ne correspond à votre recherche.' : 'Les membres seront affichés ici prochainement.';
+    zone.append(vide);
+    return;
+  }
+  vus.forEach(m => {
+    const c = document.createElement('div'); c.className = 'membre';
+    const p = document.createElement('span'); p.className = 'pastille'; p.textContent = m.nom.charAt(0).toUpperCase();
+    const t = document.createElement('span');
+    const n = document.createElement('span'); n.className = 'nom'; n.textContent = m.nom;
+    t.append(n);
+    if (m.lieu) { const l = document.createElement('span'); l.className = 'lieu'; l.textContent = m.lieu; t.append(l); }
+    c.append(p, t);
+    zone.append(c);
+  });
+}
+
+async function chargerMembres() {
+  const compte = document.getElementById('compte-membres');
+  try {
+    const r = await fetch('membres.txt', {cache: 'no-cache'});
+    listeMembres = r.ok ? lireMembres(await r.text()) : [];
+  } catch (e) {
+    listeMembres = [];
+    compte.textContent = 'Impossible de charger la liste. Vérifiez votre connexion.';
+  }
+  if (listeMembres.length) {
+    compte.textContent = listeMembres.length + (listeMembres.length > 1 ? ' membres' : ' membre');
+    document.getElementById('recherche-membres').hidden = false;
+  }
+  montrerMembres('');
+}
+
+document.getElementById('recherche-membres').addEventListener('input', e => montrerMembres(e.target.value));
+chargerMembres();
+
 afficher();
 
 document.getElementById("form-inscription-ecc").addEventListener("submit", function(e) {
   e.preventDefault();
-  var numeroPasteur = "243000000000";
+  var numeroPasteur = "243989108367";
   var nom = document.getElementById("ecc-nom").value.trim();
   var email = document.getElementById("ecc-email").value.trim() || "Non précisé";
   var whatsappMembre = document.getElementById("ecc-whatsapp").value.trim();
   var pays = document.getElementById("ecc-pays").value.trim();
   var engagement = document.getElementById("ecc-engagement").value;
   var message = document.getElementById("ecc-message").value.trim() || "Aucun";
+  var affichage = document.getElementById("ecc-affichage").checked ? "OUI, j'accepte" : "NON";
 
   var texte =
     "Bonjour E.C.C (Église Corps de Christ), nouvelle demande d'inscription :\n\n" +
@@ -431,7 +518,9 @@ document.getElementById("form-inscription-ecc").addEventListener("submit", funct
     "• WhatsApp : " + whatsappMembre + "\n" +
     "• E-mail : " + email + "\n" +
     "• Souhait : " + engagement + "\n" +
-    "• Message / Prière : " + message;
+    "• Message / Prière : " + message + "\n" +
+    "• 18 ans ou plus (ou accord des parents) : OUI\n" +
+    "• Affichage de mon nom dans la liste des membres : " + affichage;
 
   window.open("https://wa.me/" + numeroPasteur + "?text=" + encodeURIComponent(texte), "_blank");
 });
