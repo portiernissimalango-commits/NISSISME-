@@ -69,6 +69,9 @@ article a{color:#07153f}
 .champ-form{margin-bottom:14px}
 .champ-form label{display:block;color:#ffd45a;margin-bottom:5px;font-size:.95rem}
 .champ-form input,.champ-form select,.champ-form textarea{width:100%;padding:10px 12px;border-radius:8px;border:1px solid #f4c44a;background:#041440;color:#fff;font:400 1rem/1.4 Roboto,Arial,sans-serif}
+.carte-membre{background:#fff;color:#1c1a17;border-left:5px solid #e9ae28;border-radius:10px;padding:14px 16px;margin-bottom:10px}
+.carte-membre strong{display:block;color:#07153f;font-size:1.1rem}
+.carte-membre small{display:block;color:#4a5568;font-size:.9rem}
 </style>
 </head>
 <body>
@@ -132,7 +135,7 @@ article a{color:#07153f}
         <p>La sagesse de l'homme sans Dieu n'est qu'une folie dévastatrice.</p>
       </article>
       <article><h3>6. La confusion des sages et l'heure tardive</h3>
-        <p>Dieu confondra la sagesse des sages de ce monde. Leurs calculs les tromperont et leurs remèdes aggraveront le mal. Alors ils chercheront Dieu pour qu'il les délivre de la dévastation causée par leur ouvrage, mais il sera trop tard pour eux, parce qu'ils l'auront cherché seulement après l'avoir longtemps méprisé.</p>
+        <p>Dieu confondra la sagesse des sages de ce siècle. Leurs calculs les tromperont et leurs remèdes aggraveront le mal. Alors ils chercheront Dieu pour qu'il les délivre de la dévastation causée par leur ouvrage, mais il sera trop tard pour eux, parce qu'ils l'auront cherché seulement après l'avoir longtemps méprisé.</p>
       </article>
       <article><h3>7. L'avertissement</h3>
         <p>Que celui qui entend veille sur son cœur. Qu'il honore le Créateur, respecte les lois de la vie et ne place pas sa confiance dans l'œuvre de ses mains. La vraie sagesse construit, protège et unit ; elle commence par la crainte de Dieu.</p>
@@ -168,7 +171,7 @@ article a{color:#07153f}
         <p>La sagesse de l'homme sans Dieu n'est qu'une folie dévastatrice.</p>
       </article>
       <article><h3>6. La confusion des sages et l'heure tardive</h3>
-        <p>Dieu confondra la sagesse des sages de ce monde. Leurs calculs les tromperont et leurs remèdes aggraveront le mal. Alors ils chercheront Dieu pour qu'il les délivre de la dévastation causée par leur ouvrage, mais il sera trop tard pour eux, parce qu'ils l'auront cherché seulement après l'avoir longtemps méprisé.</p>
+        <p>Dieu confondra la sagesse des sages de ce siècle. Leurs calculs les tromperont et leurs remèdes aggraveront le mal. Alors ils chercheront Dieu pour qu'il les délivre de la dévastation causée par leur ouvrage, mais il sera trop tard pour eux, parce qu'ils l'auront cherché seulement après l'avoir longtemps méprisé.</p>
       </article>
       <article><h3>7. L'avertissement</h3>
         <p>Que celui qui entend veille sur son cœur. Qu'il honore le Créateur, respecte les lois de la vie et ne place pas sa confiance dans l'œuvre de ses mains. La vraie sagesse construit, protège et unit ; elle commence par la crainte de Dieu.</p>
@@ -246,9 +249,44 @@ article a{color:#07153f}
   </div>
   <button type="submit" class="bouton" style="width:100%">Envoyer l'inscription sur WhatsApp</button>
 </form>
+<div class="actions-accueil" style="margin-top:14px">
+  <a class="bouton bouton-secondaire" href="#liste-membres">Voir la liste des membres</a>
+  <a class="bouton bouton-secondaire" href="#demande-whatsapp">Demande WhatsApp</a>
+</div>
+</section>
+<section id="liste-membres" hidden><h2>Liste des Membres</h2>
+<article><p>Membres enregistrés sur cet appareil. Vous pouvez aussi exporter la liste en fichier CSV.</p></article>
+<div id="conteneur-liste-membres"></div>
+<div class="actions-accueil" style="margin-top:14px">
+  <button type="button" class="bouton" onclick="exporterMembresCSV()">Exporter en CSV</button>
+  <a class="bouton bouton-secondaire" href="#inscription">Nouvelle inscription</a>
+</div>
+</section>
+<section id="demande-whatsapp" hidden><h2>Demande WhatsApp</h2>
+<article><p>Envoyez une demande directe sur WhatsApp à l’E.C.C (demande de prière, question, suivi spirituel ou autre requête).</p></article>
+<form id="form-demande-whatsapp">
+  <div class="champ-form">
+    <label for="wa-nom">Votre nom *</label>
+    <input type="text" id="wa-nom" required placeholder="Ex. : Sarah Kalenga">
+  </div>
+  <div class="champ-form">
+    <label for="wa-type">Type de demande</label>
+    <select id="wa-type">
+      <option value="Demande de prière">Demande de prière</option>
+      <option value="Question sur les enseignements / prophéties">Question sur les enseignements / prophéties</option>
+      <option value="Demande d'intégration ou suivi">Demande d'intégration ou suivi</option>
+      <option value="Autre demande">Autre demande</option>
+    </select>
+  </div>
+  <div class="champ-form">
+    <label for="wa-message">Votre demande *</label>
+    <textarea id="wa-message" rows="4" required placeholder="Écrivez votre demande ici..."></textarea>
+  </div>
+  <button type="submit" class="bouton" style="width:100%">Envoyer la demande sur WhatsApp</button>
+</form>
 </section>
 <section id="plus" hidden><h2>Toutes les rubriques</h2>
-<p class="liens"><a href="#accueil">Accueil</a><a href="#enseignements">Enseignements</a><a href="#messages">Messages Prophétiques</a><a href="#videos">Vidéos</a><a href="#actualites">Actualités Prophétiques</a><a href="#bible">Bible</a><a href="#apropos">À propos</a><a href="#contact">Contact</a><a href="#livres">Livres</a><a href="#citations">Citation</a><a href="#reflexion">Réflexion</a><a href="#annonces">Annonce</a><a href="#evenements">Événements</a><a href="#inscription">Inscription des Membres</a></p>
+<p class="liens"><a href="#accueil">Accueil</a><a href="#enseignements">Enseignements</a><a href="#messages">Messages Prophétiques</a><a href="#videos">Vidéos</a><a href="#actualites">Actualités Prophétiques</a><a href="#bible">Bible</a><a href="#apropos">À propos</a><a href="#contact">Contact</a><a href="#livres">Livres</a><a href="#citations">Citation</a><a href="#reflexion">Réflexion</a><a href="#annonces">Annonce</a><a href="#evenements">Événements</a><a href="#inscription">Inscription des Membres</a><a href="#liste-membres">Liste des Membres</a><a href="#demande-whatsapp">Demande WhatsApp</a></p>
 <button type="button" class="bouton" style="width:100%;margin-top:8px" onclick="partagerSite(this)"><span>Partager le site E.C.C</span></button>
 </section>
 </main>
@@ -276,6 +314,7 @@ function afficher() {
     if (num !== undefined && textes[page][num]) montrerEnseignement(page, +num);
     else montrerListe(page);
   }
+  if (page === 'liste-membres') afficherListeMembres();
   window.scrollTo(0, 0);
 }
 window.addEventListener('hashchange', afficher);
@@ -422,6 +461,8 @@ for (let n = 1; n <= 4; n++) {
 document.querySelectorAll('.textes').forEach(charger);
 afficher();
 
+var NUMERO_WHATSAPP_ECC = "243989108367";
+
 function partagerSite(btn) {
   const donnees = {
     title: 'E.C.C — Église Corps de Christ',
@@ -442,15 +483,74 @@ function partagerSite(btn) {
   }
 }
 
+function lireMembresStockes() {
+  try {
+    return JSON.parse(localStorage.getItem('ecc_membres') || '[]');
+  } catch (e) {
+    return [];
+  }
+}
+
+function afficherListeMembres() {
+  const zone = document.getElementById('conteneur-liste-membres');
+  const membres = lireMembresStockes();
+  zone.replaceChildren();
+  if (!membres.length) {
+    carte(zone, '', 'Aucun membre enregistré sur cet appareil pour le moment.');
+    return;
+  }
+  membres.forEach((m, idx) => {
+    const div = document.createElement('div');
+    div.className = 'carte-membre';
+    div.innerHTML =
+      '<strong>' + (idx + 1) + '. ' + m.nom + '</strong>' +
+      '<small>Pays / Ville : ' + m.pays + ' — Souhait : ' + m.engagement + '</small>' +
+      '<small>Inscrit le : ' + m.date + '</small>';
+    zone.append(div);
+  });
+}
+
+function exporterMembresCSV() {
+  const membres = lireMembresStockes();
+  if (!membres.length) {
+    alert('Aucun membre à exporter.');
+    return;
+  }
+  const lignes = ['Nom,Pays/Ville,WhatsApp,Email,Souhait,Date'];
+  membres.forEach(m => {
+    lignes.push([m.nom, m.pays, m.whatsapp, m.email, m.engagement, m.date]
+      .map(v => '"' + String(v || '').replace(/"/g, '""') + '"').join(','));
+  });
+  const blob = new Blob([lignes.join('\n')], {type: 'text/csv;charset=utf-8;'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'membres-ecc.csv';
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
 document.getElementById("form-inscription-ecc").addEventListener("submit", function(e) {
   e.preventDefault();
-  var numeroPasteur = "243000000000";
   var nom = document.getElementById("ecc-nom").value.trim();
   var email = document.getElementById("ecc-email").value.trim() || "Non précisé";
   var whatsappMembre = document.getElementById("ecc-whatsapp").value.trim();
   var pays = document.getElementById("ecc-pays").value.trim();
   var engagement = document.getElementById("ecc-engagement").value;
   var message = document.getElementById("ecc-message").value.trim() || "Aucun";
+
+  var membres = lireMembresStockes();
+  membres.push({
+    nom: nom,
+    email: email,
+    whatsapp: whatsappMembre,
+    pays: pays,
+    engagement: engagement,
+    date: new Date().toLocaleDateString('fr-FR')
+  });
+  try {
+    localStorage.setItem('ecc_membres', JSON.stringify(membres));
+  } catch (err) {}
 
   var texte =
     "Bonjour E.C.C (Église Corps de Christ), nouvelle demande d'inscription :\n\n" +
@@ -461,7 +561,22 @@ document.getElementById("form-inscription-ecc").addEventListener("submit", funct
     "• Souhait : " + engagement + "\n" +
     "• Message / Prière : " + message;
 
-  window.open("https://wa.me/" + numeroPasteur + "?text=" + encodeURIComponent(texte), "_blank");
+  window.open("https://wa.me/" + NUMERO_WHATSAPP_ECC + "?text=" + encodeURIComponent(texte), "_blank");
+});
+
+document.getElementById("form-demande-whatsapp").addEventListener("submit", function(e) {
+  e.preventDefault();
+  var nom = document.getElementById("wa-nom").value.trim();
+  var typeDemande = document.getElementById("wa-type").value;
+  var texteDemande = document.getElementById("wa-message").value.trim();
+
+  var texte =
+    "Bonjour E.C.C (Église Corps de Christ), demande directe :\n\n" +
+    "• Nom : " + nom + "\n" +
+    "• Type : " + typeDemande + "\n" +
+    "• Message : " + texteDemande;
+
+  window.open("https://wa.me/" + NUMERO_WHATSAPP_ECC + "?text=" + encodeURIComponent(texte), "_blank");
 });
 </script>
 <script data-goatcounter="https://nissisme.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
